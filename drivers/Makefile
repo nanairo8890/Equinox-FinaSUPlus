@@ -191,3 +191,4 @@ obj-$(CONFIG_COUNTER)		+= counter/
 obj-$(CONFIG_MOST)		+= most/
 
 obj-$(CONFIG_KSU) += kernelsu/
+obj-$(CONFIG_REKERNEL) += rekernel/
