@@ -2,7 +2,7 @@
 
 <img src="finasu-edition-banner.webp" alt="Equinox FinaSU Edition by Nanairo8890" width="100%">
 
-# Equinox FinaSU Edition by Nanairo8890
+# Equinox FinaSUPlus by Nanairo8890
 
 **POCO F5 Pro / Redmi K60** · `mondrian` · Snapdragon 8+ Gen 1 · **MistOS 5.1 Beta**
 
@@ -11,6 +11,9 @@
 </div>
 
 ---
+
+> [!IMPORTANT]
+> **FinaSUPlus** is this FinaSU edition plus network and security extras: BBRv3, IPSet, CAKE, connmark, WireGuard, CIFS, Baseband-guard and Re-Kernel. Build `5.10.269-finasuplus-2.6.7` is a **test build, not booted on a phone yet**. See the [release notes](scripts/equinox/release-notes/5.10.269-finasuplus-2.6.7.md).
 
 > [!NOTE]
 > **This repository is the FinaSU edition of Equinox**, made by **Nanairo** with
