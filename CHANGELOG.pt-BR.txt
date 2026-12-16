@@ -8,6 +8,21 @@ Problemas com esta edição: reporte-os ao Nanairo8890, não ao LF52406 nem ao L
 
 ---
 
+## 2.6.8 (2026-12-13)
+
+- FinaSU atualizado da v2.0.3 para a v2.0.4 (`b6e1ce7`, versão 33428); use o manager do FinaSU v2.0.4
+- A parte de kernel do FinaSU não mudou (UAPI continua em 7): as novidades estão no manager, no ksud e na página de patch online
+- FolkZygisk: o carregador da API do Zygisk Next e os hooks de HyperOS adicionados na v2.0.3 foram revertidos no upstream
+- Manager: tela inicial em círculo de novo, escolha de skin no guia inicial, correções do COUI
+- Mesmos SUSFS, NoMount v2.3.1, BBR, DroidSpaces e instalador
+
+**Verificado**
+- Compilado com AOSP clang r614150
+- Tabela de símbolos exportados comparada com a 2.6.7 e CRCs dos módulos do vendor conferidos com a ROM (o resultado está na página da release)
+- Ainda não iniciou em um celular
+
+---
+
 ## 2.6.7 (2026-12-12)
 
 - FinaSU atualizado da v2.0.2 para a v2.0.3 (`8633a6d`, versão 33418); use o manager do FinaSU v2.0.3
