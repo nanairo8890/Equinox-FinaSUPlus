@@ -13,7 +13,7 @@
 ---
 
 > [!IMPORTANT]
-> **FinaSUPlus** is this FinaSU edition plus network and security extras: BBRv3, IPSet, CAKE, connmark, WireGuard, CIFS, Baseband-guard and Re-Kernel. Build `5.10.269-finasuplus-2.6.8` is a **test build, not booted on a phone yet**. See the [release notes](scripts/equinox/release-notes/5.10.269-finasuplus-2.6.8.md).
+> **FinaSUPlus** is this FinaSU edition plus network and security extras: BBRv3, IPSet, CAKE, connmark, WireGuard, CIFS, Baseband-guard and Re-Kernel. Build `5.10.269-finasuplus-2.6.9` is a **test build, not booted on a phone yet**. See the [release notes](scripts/equinox/release-notes/5.10.269-finasuplus-2.6.9.md).
 
 > [!NOTE]
 > **This repository is the FinaSU edition of Equinox**, made by **Nanairo** with
