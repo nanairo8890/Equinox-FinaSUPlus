@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="finasuplus-banner.png" alt="Equinox FinaSUPlus by Nanairo8890" width="480">
+<img src="finasuplus-banner.gif" alt="Equinox FinaSUPlus by Nanairo8890" width="480">
 
 # Equinox FinaSUPlus by Nanairo8890
 
